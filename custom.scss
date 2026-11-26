@@ -1,5 +1,5 @@
 /*-- scss:defaults --*/
-$font-family-sans-serif: "Pretendard", "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "NanumGothic", sans-serif;
+$font-family-sans-serif: "Deck Noto Sans KR", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "NanumGothic", sans-serif;
 $presentation-font-size-root: 32px;
 $presentation-h2-font-size: 1.45em;
 $body-bg: #fcfcfb;
@@ -19,3 +19,11 @@ $presentation-heading-color: #0b2e59;
 .reveal .section-tag { display: inline-block; font-size: 0.5em; color: #fff; background: #2a78d6; border-radius: 6px; padding: 0.1em 0.5em; margin-bottom: 0.3em; }
 .reveal .slide-number { font-size: 0.6em; }
 .reveal ul li { margin-bottom: 0.25em; }
+.reveal h2 .section-tag { float: right; font-size: 0.42em; font-weight: 600; margin: 0.55em 0 0 0.6em; letter-spacing: 0.02em; }
+.reveal .src { font-size: 0.52em; color: #6b6a66; margin-top: 0.3em; }
+.reveal .lead { font-size: 1.05em; line-height: 1.5; }
+.reveal .appendix-tag { color: #6b6a66; font-weight: 600; }
+.reveal .bigtab table { font-size: 0.86em; }
+
+// 2장 진행 순서: 표 아래 빈 공간 가운데
+.reveal .flow { text-align: center; font-size: 1.0em; margin-top: 5em; }
